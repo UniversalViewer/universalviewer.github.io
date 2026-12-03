@@ -1,3 +1,4 @@
+/* stylelint-disable selector-class-pattern */
 @use "fn" as *;
 @use "vars" as *;
 
@@ -113,11 +114,29 @@
 
 .uv-iiif-extension-host {
   &.uv-openseadragon-extension {
-    /* stylelint-disable-next-line selector-class-pattern */
     .footerPanel .search .searchTextContainer .imageButton.searchButton {
       padding: 0;
       position: relative;
       top: 1px;
     }
   }
+}
+
+.uv .rightPanel .closed .expandButton,
+.uv .rightPanel .top .collapseButton {
+  background-color: transparent;
+}
+
+.uv .footerPanel .options .btn.fullScreen,
+.uv .footerPanel .options .btn.exitFullscreen {
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.uv-iiif-extension-host.uv-openseadragon-extension
+  .centerPanel
+  .content
+  .viewer
+  button {
+  border-radius: 0;
 }

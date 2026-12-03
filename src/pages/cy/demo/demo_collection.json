@@ -5,51 +5,76 @@
   "label": "Demo Manifests",
   "manifests": [
     {
-      "label": "Book | Wellcome Library",
+      "label": "Llyfr | Llyfrgell Genedlaethol Cymru",
+      "@type": "sc:Manifest",
+      "@id": "https://iiif.llyfrgell.cymru/manifests/2.0/5009001/manifest.json"
+    },
+    {
+      "label": "Llyfr | Llyfrgell Genedlaethol Cymru",
+      "@type": "sc:Manifest",
+      "@id": "https://iiif.llyfrgell.cymru/manifests/2.0/4689002/manifest.json"
+    },
+    {
+      "label": "Llyfr (testun chwilioadwy) | Wellcome Library",
       "@type": "sc:Manifest",
       "@id": "https://wellcomelibrary.org/iiif/b18035723/manifest"
     },
     {
-      "label": "Manuscript | British Library",
+      "label": "Llyfr (lluniau) | Llyfrgell Genedlaethol Cymru",
+      "@type": "sc:Manifest",
+      "@id": "https://iiif.llyfrgell.cymru/manifests/2.0/1202630/manifest.json"
+    },
+    {
+      "label": "Llawysgrif | British Library",
       "@type": "sc:Manifest",
       "@id": "https://bl.digirati.io/iiif/ark:/81055/vdc_100104060212.0x000001"
     },
     {
+      "label": "Llawysgrif | Llyfrgell Genedlaethol Cymru",
+      "@type": "sc:Manifest",
+      "@id": "https://iiif.llyfrgell.cymru/manifests/2.0/4643531/manifest.json"
+    },
+    {
+      "label": "Multispectral Imaging | British Library",
+      "@type": "sc:Manifest",
+      "@id": " https://bl.digirati.io/manifests/ark:/81055/man_10000049.0x000001"
+    },
+    {
       "@id": "https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz001nwthk/manifest",
       "@type": "sc:Manifest",
-      "label": "Scroll (Vertical) | UCLA Library"
+      "label": "Sgrôl (Fertigol) | UCLA Library"
     },
     {
       "@id": "https://data.idp.bl.uk/iiif/3/manifest/967B14BF8CFF43A3B12837F2829B7BAE",
       "@type": "sc:Manifest",
-      "label": "Scroll (Horizontal) | British Library"
+      "label": "Sgrôl (Llorweddol) | British Library"
     },
     {
       "@id": "https://wellcomelibrary.org/iiif/b23984958/manifest",
       "@type": "sc:Manifest",
-      "label": "Image | Wellcome Collection"
+      "label": "Llun | Wellcome Collection"
     },
     {
       "@id": "https://damsssl.llgc.org.uk/iiif/2.0/2373813/manifest.json",
       "@type": "sc:Collection",
-      "label": "IIIF Collection | Llyfrgell Genedlaethol Cymru"
+      "label": "Casgliad IIIF (cylchgrawn) | Llyfrgell Genedlaethol Cymru"
     },
     {
-      "@id": "https://biiif-template-example-3kntb3jpl-mnemoscene.vercel.app/audio/index.json",
+      "@id": "https://digital.library.villanova.edu/Item/vudl:1158736/Manifest",
       "@type": "sc:Manifest",
-      "label": "Audio",
+      "label": "Sain | Villanova University",
+      "visible": true
+    },
+    {
+      "@id": "https://datasyllwr.llgc.org.uk/manifests/dlg/ABERYSTWYTH_AND_BANGOR.json",
+      "@type": "sc:Manifest",
+      "label": "Ffilm | Llyfrgell Genedlaethol Cymru",
       "visible": true
     },
     {
       "@id": "https://iiif.io/api/cookbook/recipe/0064-opera-one-canvas/manifest.json",
       "@type": "sc:Manifest",
-      "label": "Video",
-      "visible": true
-    },
-    {
-      "@id": "https://ebook-test-manifests.netlify.app/collection/alice-in-wonderland/index.json",
-      "@type": "sc:Manifest",
-      "label": "Ebook",
+      "label": "Fideo",
       "visible": true
     },
     {
@@ -63,6 +88,11 @@
       "@type": "sc:Manifest",
       "label": "3D",
       "visible": true
+    },
+    {
+      "label": "Map | Llyfrgell Genedlaethol Cymru",
+      "@type": "sc:Manifest",
+      "@id": "https://iiif.llyfrgell.cymru/manifests/2.0/4576899/manifest.json"
     }
   ]
 }

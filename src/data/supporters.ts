@@ -59,7 +59,7 @@ export default {
     },
     {
       "name":"Notch8",
-      "logo":"Notch8_Color.avif", 
+      "logo": "Notch8.png", 
       "url":"https://www.notch8.com",
     },
     {
