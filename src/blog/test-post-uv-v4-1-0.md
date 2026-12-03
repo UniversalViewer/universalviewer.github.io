@@ -1,6 +1,6 @@
 ---
 title: "Universal Viewer v4.1.0 is here!"
-description: "Another test blog post taken from an old BL blog"
+description: "New image manipulation controls in UV 4.1.0"
 date: 2026-02-16
 language: "en"
 author: "Universal Viewer Steering Group"

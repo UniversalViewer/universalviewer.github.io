@@ -1,6 +1,6 @@
 ---
 title: "Working Together: The UV Community Sprint Experience"
-description: "A test blog post taken from an old BL blog"
+description: "How do you collaborate on a piece of software with a community of users and developers distributed around the world?"
 date: 2026-02-17
 language: "en"
 author: "Universal Viewer Steering Group"
