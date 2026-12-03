@@ -5,9 +5,9 @@
   "label": "Demo Manifests",
   "manifests": [
     {
-      "label": "Book | Wellcome Library",
+      "label": "Book | Llyfrgell Genedlaethol Cymru",
       "@type": "sc:Manifest",
-      "@id": "https://wellcomelibrary.org/iiif/b18035723/manifest"
+      "@id": "https://iiif.llyfrgell.cymru/manifests/2.0/5009001/manifest.json"
     },
     {
       "label": "Manuscript | British Library",
