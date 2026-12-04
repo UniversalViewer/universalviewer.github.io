@@ -1,0 +1,10 @@
+@use "fn" as *;
+@use "vars" as *;
+@use "props";
+
+.container {
+  width: 100%;
+  padding: 0 remval(24);
+  max-width: remval(1440);
+  margin: 0 auto;
+}
