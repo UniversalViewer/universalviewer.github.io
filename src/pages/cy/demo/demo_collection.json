@@ -15,12 +15,17 @@
       "@id": "https://iiif.llyfrgell.cymru/manifests/2.0/4689002/manifest.json"
     },
     {
-      "label": "Llyfr (testun chwilioadwy) | Wellcome Library",
+      "label": "Llyfr (testun chwiliadwy) | Wellcome Library",
       "@type": "sc:Manifest",
       "@id": "https://wellcomelibrary.org/iiif/b18035723/manifest"
     },
     {
-      "label": "Llyfr (lluniau) | Llyfrgell Genedlaethol Cymru",
+      "label": "Llyfr (cynnwys mewnol) | Villanova University",
+      "@type": "sc:Manifest",
+      "@id": "https://digital.library.villanova.edu/Collection/vudl:3/IIIF"
+    },
+    {
+      "label": "Llyfr (delweddau) | Llyfrgell Genedlaethol Cymru",
       "@type": "sc:Manifest",
       "@id": "https://iiif.llyfrgell.cymru/manifests/2.0/1202630/manifest.json"
     },
@@ -35,7 +40,7 @@
       "@id": "https://iiif.llyfrgell.cymru/manifests/2.0/4643531/manifest.json"
     },
     {
-      "label": "Delweddu Amlsbectrol | British Library",
+      "label": "Delwedd Amlsbectrwm | British Library",
       "@type": "sc:Manifest",
       "@id": " https://bl.digirati.io/manifests/ark:/81055/man_10000049.0x000001"
     },
@@ -52,7 +57,7 @@
     {
       "@id": "https://wellcomelibrary.org/iiif/b23984958/manifest",
       "@type": "sc:Manifest",
-      "label": "Llun | Wellcome Collection"
+      "label": "Delwedd | Wellcome Collection"
     },
     {
       "@id": "https://damsssl.llgc.org.uk/iiif/2.0/2373813/manifest.json",
