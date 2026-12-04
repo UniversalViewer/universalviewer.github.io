@@ -20,6 +20,11 @@
       "@id": "https://wellcomelibrary.org/iiif/b18035723/manifest"
     },
     {
+      "label": "Book (nested content) | Villanova University",
+      "@type": "sc:Manifest",
+      "@id": "https://digital.library.villanova.edu/Collection/vudl:3/IIIF"
+    },
+    {
       "label": "Book (drawings) | Llyfrgell Genedlaethol Cymru",
       "@type": "sc:Manifest",
       "@id": "https://iiif.llyfrgell.cymru/manifests/2.0/1202630/manifest.json"
