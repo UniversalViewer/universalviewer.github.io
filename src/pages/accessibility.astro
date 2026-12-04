@@ -1,6 +1,12 @@
 ---
 import BaseLayout from "@layouts/BaseLayout.astro";
+import { getRelativeLocaleUrl } from "astro:i18n";
+import type { Lang } from "../i18n/ui";
+
 const pageTitle = "Accessibility";
+
+const locale = Astro.currentLocale as Lang;
+const contactUrl = getRelativeLocaleUrl(locale, "/contact");
 ---
 
 <BaseLayout pageTitle={pageTitle}>
@@ -28,9 +34,10 @@ const pageTitle = "Accessibility";
         recent versions of JAWS, NVDA and VoiceOver)
       </li>
       <li>
-        We've also made the website text as simple as possible to understand.
-        AbilityNet has advice on making your device easier to use if you have a
-        disability.
+        We've also made the website text as simple as possible to
+        understand.&nbsp;
+        <a href="https://mcmw.abilitynet.org.uk/" target="_blank">AbilityNet</a> has
+        advice on making your device easier to use if you have a disability.
       </li>
     </ul>
 
@@ -45,17 +52,24 @@ const pageTitle = "Accessibility";
 
     <p>
       If you find any problems not listed on this page or think we’re not
-      meeting accessibility requirements, please contact us.
+      meeting accessibility requirements, please <a href={contactUrl}
+        >contact us</a
+      >.
     </p>
     <p>
       If you need information on this website in a different format like
       accessible PDF, large print, easy read, audio recording or braille: email:
-      universalviewerapp@gmail.com
+      <a href="mailto:universalviewerapp@gmail.com"
+        >universalviewerapp@gmail.com</a
+      >
     </p>
 
     <p>
       For a more immediate response, you can join our Slack community, where we
-      have a dedicated community-chat channel.
+      have a dedicated <a
+        href="https://app.slack.com/client/T06PSKEJX/C08N0ELVB"
+        >community-chat channel</a
+      >.
     </p>
 
     <h2>Enforcement procedure</h2>
@@ -63,8 +77,10 @@ const pageTitle = "Accessibility";
       The Equality and Human Rights Commission (EHRC) is responsible for
       enforcing the Public Sector Bodies (Websites and Mobile Applications) (No.
       2) Accessibility Regulations 2018 (the ‘accessibility regulations’). If
-      you’re not happy with how we respond to your complaint, contact the
-      Equality Advisory and Support Service (EASS).
+      you’re not happy with how we respond to your complaint, <a
+        href="https://www.equalityadvisoryservice.com/"
+        >contact the Equality Advisory and Support Service (EASS)</a
+      >.
     </p>
     <p>
       Technical information about this website’s accessibility The Universal
@@ -75,9 +91,11 @@ const pageTitle = "Accessibility";
 
     <h2>Non-accessible content</h2>
     <p>
-      This website is partially compliant with the Web Content Accessibility
-      Guidelines version 2.2 AA standard, due to the non-compliances listed
-      below. We plan to address these issues in upcoming development cycles.
+      This website is partially compliant with the <a
+        href="https://www.w3.org/TR/WCAG21/"
+        >Web Content Accessibility Guidelines version 2.2 AA</a
+      > standard, due to the non-compliances listed below. We plan to address these
+      issues in upcoming development cycles.
     </p>
     <p>The content listed below is non-accessible for the following reasons:</p>
     <ul>
@@ -121,13 +139,20 @@ const pageTitle = "Accessibility";
     <p>Some key tools used to test the site are listed below:</p>
     <ul>
       <li>
-        WAVE evaluator: identifies many accessibility and Web Content
-        Accessibility Guideline (WCAG) errors.
+        <a href="https://wave.webaim.org/">WAVE evaluator</a>: identifies many
+        accessibility and Web Content Accessibility Guideline (WCAG) errors.
       </li>
-      <li>aXe: provides an in-depth insight into issues</li>
       <li>
-        WCAG color contrast checker: Chrome extension for checking colour
-        contrast
+        <a
+          href="https://chromewebstore.google.com/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd"
+          >aXe</a
+        >: provides an in-depth insight into issues
+      </li>
+      <li>
+        <a
+          href="https://chromewebstore.google.com/detail/wcag-color-contrast-check/plnahcmalebffmaghcpcmpaciebdhgdf?hl=en"
+          >WCAG color contrast checker</a
+        >: Chrome extension for checking colour contrast
       </li>
     </ul>
 
