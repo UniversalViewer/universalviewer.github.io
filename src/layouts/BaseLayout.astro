@@ -51,10 +51,18 @@ const { pageTitle = defaultTitle, mainClass } = Astro.props;
     <slot name="head" />
   </head>
   <body>
+    <div class="skip-to-main" id="skip-to-main">
+      <a href="#uv_main" class="visually-hidden focusable">
+        {t("general.skip")}
+      </a>
+    </div>
     <SVGs />
-
     <Header />
-    <main class:list={["main", mainClass]} aria-label={t("site.main")}>
+    <main
+      class:list={["main", mainClass]}
+      aria-label={t("site.main")}
+      id="uv_main"
+    >
       <slot />
     </main>
     <Footer />

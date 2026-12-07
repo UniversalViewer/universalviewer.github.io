@@ -69,6 +69,46 @@ nav {
   font-family: var(--uvio-font-family-nav);
 }
 
+.visually-hidden {
+  position: absolute !important;
+  overflow: hidden;
+  clip-path: rect(1px, 1px, 1px, 1px);
+  width: 1px;
+  height: 1px;
+  overflow-wrap: normal;
+}
+
+.visually-hidden.focusable:active,
+.visually-hidden.focusable:focus {
+  position: static !important;
+  overflow: visible;
+  clip-path: auto;
+  width: auto;
+  height: auto;
+}
+
+.skip-to-main {
+  display: block;
+  overflow: hidden;
+  background-color: var(--uvio-purple-darker);
+}
+
+.skip-to-main a {
+  margin: 20px;
+  display: block;
+  float: left;
+  color: #fff;
+  font-size: remval(22);
+  font-weight: 500;
+}
+
+.skip-to-main a.visually-hidden.focusable:focus {
+  height: auto;
+  width: auto;
+  position: relative;
+  overflow: hidden;
+}
+
 .page-heading {
   margin-top: remval(48);
   margin-bottom: remval(48);
