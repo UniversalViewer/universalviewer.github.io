@@ -1,0 +1,73 @@
+---
+import type { Lang } from "@i18n/ui";
+import { useTranslations } from "@i18n/utils";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import SVGs from "../components/SVGs.astro";
+import "../styles/global.scss";
+
+const locale = Astro.currentLocale as Lang;
+
+const t = useTranslations(locale);
+
+const langAttr = locale == "cy" ? "cy-GB" : "en";
+
+interface Props {
+  pageTitle?: string;
+  mainClass?: string;
+}
+
+const defaultTitle = "Universal Viewer";
+
+const { pageTitle = defaultTitle, mainClass } = Astro.props;
+---
+
+<html lang={langAttr} class="dm-sans-regular">
+  <head>
+    <meta charset="utf-8" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/favicons/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/favicons/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/favicons/favicon-16x16.png"
+    />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>
+      {pageTitle == defaultTitle ? pageTitle : pageTitle + " - " + defaultTitle}
+    </title>
+    <slot name="head" />
+  </head>
+  <body>
+    <div class="skip-to-main" id="skip-to-main">
+      <a href="#uv_main" class="visually-hidden focusable">
+        {t("general.skip")}
+      </a>
+    </div>
+    <SVGs />
+    <Header />
+    <main
+      class:list={["main", mainClass]}
+      aria-label={t("site.main")}
+      id="uv_main"
+    >
+      <slot />
+    </main>
+    <Footer />
+    <!-- <script>
+      import "../scripts/menu.js";
+    </script> -->
+  </body>
+</html>
