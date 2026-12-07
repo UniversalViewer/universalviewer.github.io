@@ -3,6 +3,7 @@ export default {
     'site.main': 'Prif ardal gynnwys Universal Viewer',
     'site.footer': 'Troedyn gwefan Universal Viewer',
 
+    'general.skip': 'Neidio i\'r prif gynnwys',
     'general.english': 'Saesneg',
     'general.welsh': 'Cymraeg',
     'general.learnMore': 'Dysgu mwy',

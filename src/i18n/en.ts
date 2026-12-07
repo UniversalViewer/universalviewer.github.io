@@ -3,6 +3,7 @@ export default {
     'site.main': 'Universal Viewer main content area',
     'site.footer': 'Universal Viewer site footer',
 
+    'general.skip': 'Skip to main content',
     'general.english': 'English',
     'general.welsh': 'Welsh',
     'general.learnMore': 'Learn more',
