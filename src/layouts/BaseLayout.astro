@@ -17,7 +17,9 @@ interface Props {
   mainClass?: string;
 }
 
-const { pageTitle = "Universal Viewer", mainClass } = Astro.props;
+const defaultTitle = "Universal Viewer";
+
+const { pageTitle = defaultTitle, mainClass } = Astro.props;
 ---
 
 <html lang={langAttr} class="dm-sans-regular">
@@ -43,7 +45,9 @@ const { pageTitle = "Universal Viewer", mainClass } = Astro.props;
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
-    <title>{pageTitle}</title>
+    <title>
+      {pageTitle == defaultTitle ? pageTitle : pageTitle + " - " + defaultTitle}
+    </title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
