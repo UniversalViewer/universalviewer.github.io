@@ -144,3 +144,28 @@
   button {
   border-radius: 0;
 }
+
+.iiif-tree-component ul.tree li a {
+  font-size: 12px;
+}
+
+.uv .overlay.download .middle .content ol.options li {
+  font-size: 12px;
+}
+
+.uv .overlay.download .middle .footer button,
+.uv .overlay .middle .copyBtn,
+.uv .overlay .middle .buttons .btn {
+  font-size: 12px;
+  text-transform: none;
+  font-weight: normal;
+  letter-spacing: 0;
+  border-radius: 0;
+}
+
+.uv .overlay.download .middle .content ol.options li button {
+  font-size: 12px;
+  text-transform: none;
+  font-weight: normal;
+  letter-spacing: 0;
+}
