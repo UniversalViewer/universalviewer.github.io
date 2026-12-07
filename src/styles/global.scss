@@ -72,7 +72,7 @@ nav {
 .visually-hidden {
   position: absolute !important;
   overflow: hidden;
-  clip-path: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
   width: 1px;
   height: 1px;
   overflow-wrap: normal;
@@ -82,7 +82,7 @@ nav {
 .visually-hidden.focusable:focus {
   position: static !important;
   overflow: visible;
-  clip-path: auto;
+  clip-path: none;
   width: auto;
   height: auto;
 }
